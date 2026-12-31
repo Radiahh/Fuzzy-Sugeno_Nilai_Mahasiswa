@@ -1,4 +1,3 @@
-"""Grafik output singleton Sugeno orde nol (Gambar 3). Konstanta diambil dari inference.py."""
 import matplotlib.pyplot as plt
 from inference import output
 
